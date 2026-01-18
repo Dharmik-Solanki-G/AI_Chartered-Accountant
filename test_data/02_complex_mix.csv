@@ -1,0 +1,8 @@
+Date,Description,Debit,Credit,Balance
+2024-03-01,Client Payment - INV001,,150000,1114800
+2024-03-03,AWS Services,4500,,1110300
+2024-03-05,Staff Salary - John Doe,35000,,1075300
+2024-03-10,Loan EMI Payment,12000,,1063300
+2024-03-12,Interest Credit,,850,1064150
+2024-03-15,Office Renovation (Capital),50000,,1014150
+2024-03-20,Tax Refund,,25000,1039150

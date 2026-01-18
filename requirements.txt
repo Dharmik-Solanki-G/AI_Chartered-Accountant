@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+streamlit
+pandas
+pdfplumber
+tabula-py
+ollama
+sqlite-utils
+pydantic
+python-multipart
+requests

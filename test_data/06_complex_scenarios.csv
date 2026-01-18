@@ -1,0 +1,11 @@
+Date,Description,Debit,Credit,Balance
+2024-06-01,Opening Balance,,500000,500000
+2024-06-02,Cash Withdrawal (Self),10000,,490000
+2024-06-03,Contra: Cash Deposit to Petty Cash,5000,,485000
+2024-06-05,Wrong Debit - REV 12345,15000,,470000
+2024-06-05,Reversal of Wrong Debit,,15000,485000
+2024-06-10,Forex Payment: SUBSCRIPTION US,1200,,483800
+2024-06-10,Forex Markup Charges,45,,483755
+2024-06-15,GST Payment (IGST),25000,,458755
+2024-06-20,Dividend from Reliance Industries,,4500,463255
+2024-06-25,TDS Deducted on Interest,,500,463755
